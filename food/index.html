@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food cart-list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="Jaswanth">Jaswanth Restaurent</h1>
+    <div class="container">
+    <p class="description">Enjoy Here Food Like Pizza Burger Biryani.</p>
+    <script src="script.js"></script>
+    <div class="food-item" id="food1">
+        <img src="https://th.bing.com/th/id/OIP.h2T30bSRq85U7z6y2psLcAHaHa?rs=1&pid=ImgDetMain" height="100" width="50"
+            alt="pizza">
+        <h3>Pizza</h3>
+        <p>$12.99</p>
+        <button onclick="addToCart('Pizza', 12.99)">Add to Cart</button>
+    </div>
+
+    <div class="food-item" id="food2">
+        <img src="https://alchetron.com/cdn/steak-burger-e7cd87df-8263-4769-9fba-1dcb62a8017-resize-750.png"
+            height="100" width="50" alt="Burger">
+        <h3>Burger</h3>
+        <p>$15.99</p>
+        <button onclick="addToCart('Burger', 8.99)">Add to Cart</button>
+    </div>
+
+    <div class="food-item" id="food3">
+        <img src="https://th.bing.com/th/id/OIP.VPJylD7GGrBI2uBTDEGCdgHaE8?rs=1&pid=ImgDetMain" height="100" width="50"
+            alt="Biryani">
+        <h3>Biryani</h3>
+        <p>$15.99</p>
+        <button onclick="addToCart('Biryani', 15.99)">Add to Cart</button>
+    </div>
+
+    <div class="cart">
+        <img src="https://th.bing.com/th/id/OIP.SeP2PLQU7jNxqd3uHojMJQHaHa?w=218&h=219&c=7&r=0&o=5&dpr=1.4&pid=1.7"
+            height="100" width="330" alt="Shopping Cart">
+        <h2>Shopping Cart</h2>
+        <ul id="cart-list">
+        </ul>
+        <p>Total: $<span id="total-price">0.00</span></p>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
